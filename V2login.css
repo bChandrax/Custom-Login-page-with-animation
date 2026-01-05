@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+}
+
+body{
+    background: rgb(255, 222, 251);
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+main{
+    margin-block: auto;
+    background: #ffffff;
+    width: 600px;
+    height:70%;
+    overflow: hidden;
+    border-radius: 30px;
+    align-self: center;
+    margin-inline: auto;
+}
+
+.cont{
+    display: flex;
+    width: 900px;
+    height: 100%;
+}
+
+.logolinks{
+    width: 60%;
+    justify-content: space-evenly;
+    width: fit-content;
+}
+
+.logolinks>*{
+    height: 30px;
+    border: 2px solid #000000;
+    padding: 2px;
+    border-radius: 20%;
+}
+
+.logolinks>*:hover{
+    scale: 1.1;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+.cont>*{
+    width:300px;
+    padding: 20px;
+}
+
+.signin>*{
+    margin: 0 auto;
+}
+
+.CreateAcc{
+    height: 100%;
+}
+
+.CreateAcc>*{
+    margin: 0 auto;
+}
+
+.alt{
+    margin-top: 10px;
+}
+
+.alt,.forgot{
+    text-align: center;
+    color: #00000055;
+}
+
+.forgot:hover{
+    cursor: pointer;
+}
+
+h1{
+    height: 20%;
+    text-align: center;
+}
+
+.inputholder{
+    margin-top: 10%;
+    height: 30%;
+}
+
+.inputholder>*{
+    margin-left: 20px;
+    width: 80%;
+    margin-top: 4px;
+    border: none;
+    background-color: rgba(0, 0, 0, 0.035);
+    height: 20%;
+    text-align: center;
+    border-radius: 3px;
+}
+
+.done{
+    margin-left: 75px;
+    margin-top: 10px;
+    border: none;
+    height: 15%;
+    width: 40%;
+    border-radius: 20px;
+    background-color: orangered;
+}
+
+.done:hover{
+    background-color: aqua;
+    transition: .5s ease;
+    cursor: pointer;
+}
+
+.pass{
+    background-color: blue;
+    text-align: center;
+    border-radius: 30px;
+    height: 100%;
+    box-shadow: #000000;
+}
+
+.pass p{
+    color: aqua;
+}
+
+h2{
+    margin-top: 50%;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.switch{
+    border:none;
+    height: 40px;
+    width: 100px;
+    border-radius: 20px;
+    margin-top: 40px;
+    margin-top: 10px;
+    background-color: rgb(255, 255, 255);
+}
+
+.switch:hover{
+    background-color: aqua;
+    transition: .5s ease;
+    cursor: pointer;
+}
+
